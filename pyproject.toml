@@ -12,14 +12,14 @@ dependencies = [
     "typer==0.29.*",
     "pyinstrument==5.1.*",
     "python-dotenv==1.2.*",
-    "httpx==0.28.*",
+    "httpx==0.29.*",
 ]
 
 [dependency-groups]
 dev = [
     "ruff==0.17.*",
-    "pyrefly==1.4.*",
-    "complexipy==8.3.*",
+    "pyrefly==1.5.*",
+    "complexipy==9.0.*",
 ]
 
 [tool.ruff]

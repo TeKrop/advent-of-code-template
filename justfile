@@ -13,6 +13,10 @@ run day="" data_type="" benchmark="false" submit="false":
 create-next-day:
     uv run aoc.py create-next-day
 
+# benchmark all days (or one day) with hyperfine and update the README
+bench day="":
+    uv run bench.py {{ day }}
+
 # run type checker
 check:
     @echo "Running type checker..."

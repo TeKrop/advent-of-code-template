@@ -12,6 +12,8 @@ The project uses `uv` for dependencies management, install it first : https://do
 
 Then, install dependencies with `uv sync` (it downloads Python 3.15 if needed)
 
+To record timings in the README, also install `hyperfine`: https://github.com/sharkdp/hyperfine#installation
+
 ## 🏃 Run
 
 Global usage
@@ -54,6 +56,7 @@ If --submit is used, solution will be submitted on AoC website using your AOC_SE
 
 The project requires Python 3.15. A `justfile` gives shortcuts to common tasks (`just` lists them):
 
+- `just bench [day]` : time every existing day (or one day) with `hyperfine` on `input.txt` and write the results in the Progress table. Times include interpreter startup
 - `just check` : type checking with `pyrefly` (strict preset)
 - `just lint` : linting with `ruff`, then cognitive complexity check with `complexipy`
 - `just format` : formatting with `ruff`
@@ -61,19 +64,22 @@ The project requires Python 3.15. A `justfile` gives shortcuts to common tasks (
 
 ## 🎯 Progress
 
-| Day    | Part 1 | Part 2 |
-|--------|--------|--------|
-| Day 1  |       |       |
-| Day 2  |       |       |
-| Day 3  |       |       |
-| Day 4  |       |       |
-| Day 5  |       |       |
-| Day 6  |       |       |
-| Day 7  |       |       |
-| Day 8  |       |       |
-| Day 9  |       |        |
-| Day 10 |       |        |
-| Day 11 |       |        |
-| Day 12 |        |        |
+| Day    | Part 1 | Part 2 | Time |
+|--------|--------|--------|------|
+| Day 1  |       |       |  |
+| Day 2  |       |       |  |
+| Day 3  |       |       |  |
+| Day 4  |       |       |  |
+| Day 5  |       |       |  |
+| Day 6  |       |       |  |
+| Day 7  |       |       |  |
+| Day 8  |       |       |  |
+| Day 9  |       |        |  |
+| Day 10 |       |        |  |
+| Day 11 |       |        |  |
+| Day 12 |        |        |  |
+
+<!-- bench-note -->
+<!-- /bench-note -->
 
 *Legend: ⭐ = Star won (solution implemented)*
